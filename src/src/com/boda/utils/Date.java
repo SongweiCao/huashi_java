@@ -50,9 +50,9 @@ public class Date {
      * @return      天数差（当前日期 - 指定日期）
      */
 
-    public long between(int year, int month, int day) {
+    public long between(Date date) {
         long days1 = getTotalDays(this.year, this.month, this.day);
-        long days2 = getTotalDays(year, month, day);
+        long days2 = getTotalDays(date.year, date.month, date.day);
         return days1 - days2 > 0 ? days1 - days2 : days2 - days1;
     }
 
