@@ -4,6 +4,11 @@ package study;
  * 二分查找
  */
 public class binarySearch {
+    /**
+     * 主函数
+     *
+     * @param args 命令行参数
+     */
     public static void main(String[] args) {
         int[] nums = {75, 53, 32, 12, 46, 199, 17, 54};
         // 原始数组
@@ -22,6 +27,11 @@ public class binarySearch {
         System.out.println("查找元素 54 下标: " + (binarySearch(nums, 54) == -1 ? "未找到" : binarySearch(nums, 54)));
     }
 
+    /**
+     * 冒泡排序
+     *
+     * @param nums 数组
+     */
     public static void bubbleSort(int[] nums) {
         if (nums == null || nums.length == 0) {
             return;
@@ -37,6 +47,13 @@ public class binarySearch {
         }
     }
 
+    /**
+     * 二分查找
+     *
+     * @param nums   数组
+     * @param target 目标值
+     * @return 目标值下标
+     */
     public static int binarySearch(int[] nums, int target) {
         if (nums == null || nums.length == 0) {
             return -1;
