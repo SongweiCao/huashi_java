@@ -125,6 +125,13 @@ public class binarySearch {
         }
     }
 
+    /**
+     * 二分查找
+     *
+     * @param nums   已排序数组
+     * @param target 目标值
+     * @return 目标值在数组中的下标，若不存在则返回-1
+     */
     public static int binarySearch(int[] nums, int target) {
         // 空数组或者null检查
         if (nums == null || nums.length == 0) {
